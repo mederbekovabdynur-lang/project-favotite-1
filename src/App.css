@@ -1,0 +1,38 @@
+.flexp {
+    display: flex;
+    gap: 50px;
+}
+
+.wishlist {
+    display: flex;
+    flex-wrap: wrap;
+    width: 1170px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+.content {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.div1 {
+    /* Cart Section */
+    width: 1170px;
+    height: 102px;
+    border: 2px solid blue;
+    display: flex;
+    align-items: center;
+}
+
+.div2 h1 {
+    color: black;
+    background-color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.div2 img {
+    width: 48px;
+    height: 42.22px;
+}

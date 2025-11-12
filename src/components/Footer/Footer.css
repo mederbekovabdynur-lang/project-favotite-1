@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.footer {
+    width: 1440px;
+    height: 440px;
+    margin: 0 auto;
+    background-color: black;
+    padding: 80px 135px 124px 135px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content h1 {
+    color: rgba(250, 250, 250, 1);
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 3%;
+    text-align: left;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+}
+
+.content input {
+    /* Send Mail */
+    width: 217px;
+    height: 48px;
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 32;
+    padding: 12px 0px 12px 16px;
+    background-color: black;
+    border: 1px solid white;
+    outline: none;
+    color: white;
+
+}
+
+.content img {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    left: 170px;
+    cursor: pointer;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.content h2 {
+    color: rgba(250, 250, 250, 1);
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.content h4 {
+    color: rgba(250, 250, 250, 1);
+
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.content h5 {
+    color: rgba(250, 250, 250, 1);
+
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
